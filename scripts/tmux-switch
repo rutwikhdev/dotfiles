@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+target=$(tmux list-sessions -F "#{session_name}: #{session_windows} windows" 2>/dev/null |
+  fzf --prompt="TMUX session > " --height=40% --reverse | cut -d: -f1)
+
+[ -n "$target" ] || exit 0
+
+if [ -n "$TMUX" ]; then
+  tmux switch-client -t "$target"
+else
+  tmux attach-session -t "$target"
+fi

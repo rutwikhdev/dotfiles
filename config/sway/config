@@ -246,7 +246,7 @@ for_window [app_id="firefox"] inhibit_idle fullscreen
 #     swaybar_command waybar
 # }
 bar {
-    position top
+    position bottom
 
     # When the status_command prints a new line to stdout, swaybar updates.
     # The default just shows the current date and time.
