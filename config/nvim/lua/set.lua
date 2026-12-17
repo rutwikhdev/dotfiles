@@ -1,5 +1,5 @@
 vim.g.mapleader = " "
-vim.g.maplocalleader = " "
+vim.g.maplocalleader = "\\"
 vim.g.have_nerd_font = true
 vim.o.number = true
 vim.o.relativenumber = true
@@ -39,3 +39,7 @@ vim.opt.shiftround = true -- round indents to nearest shiftwidth multiple
 
 vim.g.loaded_netrw = 0
 vim.g.loaded_netrwPlugin = 0
+
+-- latex
+vim.g.vimtex_compiler_method = "latexmk"
+vim.g.vimtex_view_method = "zathura"
